@@ -4,6 +4,10 @@
 
 # Y-Link
 
+## 软件著作权与使用许可
+
+Y-Link 软件已办理计算机软件著作权登记。项目仅供非商业交流与学习，禁止任何个人、组织将本项目用于任何形式的商业活动。原作者夜喵cats保留其依法享有的全部权利。具体条款见 [LICENSE](./LICENSE)。
+
 **文创出入库与 O2O 预订系统**
 
 面向文创、非遗、门店与活动场景的一体化库存管理平台
@@ -14,7 +18,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-SQLite%20%7C%20MySQL-003B57?logo=sqlite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-5FA04E?logo=node.js&logoColor=white)
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue)](./LICENSE)
+[![使用许可：仅供非商业交流与学习](https://img.shields.io/badge/License-Non--Commercial-orange)](./LICENSE)
 
 [界面预览](#界面预览) · [功能概览](#功能概览) · [使用说明书](#使用说明书) · [快速部署](#推荐部署1panel-单镜像) · [本地开发](#本地开发) · [更新日志](./docs/版本发布历史与更新日志.md) · [使用指南](./docs/Y-Link使用指南.md) · [GitHub Wiki](https://github.com/HF-CYGG/Y-Link/wiki)
 
