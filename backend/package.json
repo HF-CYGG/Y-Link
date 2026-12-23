@@ -1,7 +1,7 @@
 {
   "name": "y-link-backend",
   "version": "1.0.0",
-  "license": "GPL-3.0-only",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "scripts": {
